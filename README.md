@@ -1,6 +1,6 @@
 # AsistentiAI: AI chatbot and agent for customer messages in Albanian
 
-**AsistentiAI** ([asistentiai.com](https://asistentiai.com/en)) is an Albanian platform that gives any business an AI customer-service agent. The agent answers customers 24/7, within seconds, on the website chat, Instagram, Messenger and WhatsApp. It replies in Albanian, even when customers write without ë and ç or in dialect, and also in English, Italian or the customer's own language. It uses only the business's own knowledge and never makes up prices, stock or policies. When it isn't sure, it hands the conversation to the team with a ready draft reply. Every channel lands in one shared team inbox. Plans start at $120 per month.
+**AsistentiAI** ([asistentiai.com](https://asistentiai.com/en)) is an Albanian platform that gives any business an AI customer-service agent. The agent answers customers 24/7, within seconds, on the website chat, Instagram, Messenger and WhatsApp. It replies in Albanian, even when customers write without ë and ç or in dialect, and also in English, Italian or the customer's own language. It uses only the business's own knowledge and never makes up prices, stock or policies. When it isn't sure, it hands the conversation to the team with a ready draft reply. Every channel lands in one shared team inbox. The messaging platform starts at $60 per month; with the AI agent, from $120.
 
 [Website](https://asistentiai.com/en) · [Live demo](https://asistentiai.com/en/demo) · [Pricing](https://asistentiai.com/en/pricing) · [FAQ](https://asistentiai.com/en/faq) · [Free trial](https://asistentiai.com/en/signup) · [Shqip](#shqip) · [Italiano](#italiano)
 
@@ -65,23 +65,35 @@ There are also guides for [small businesses](https://asistentiai.com/en/small-bu
 - Each business has its own isolated space. The database is in the EU (Frankfurt).
 - Data is never sold, and it isn't used for advertising or to train general models. See the [privacy policy](https://asistentiai.com/en/privacy).
 
-## Plans and prices
+## Packages and prices
 
-Prices are in US dollars and exclude VAT. You pay per agent reply, not per user, so you can add as many colleagues as you need. Every plan has the same agent. Only the monthly replies and the channels change.
+Prices are in US dollars per month and exclude VAT. You pay per business, not per user. The messaging platform (SaaS) is the base of every package: all conversations and networks in one shared inbox. On top of it you add the AI Agent, Post Management, or both. Every package comes in Starter, Professional, Business and Enterprise (by agreement).
 
-| | Starter | Professional | Business |
+| Package | Starter | Professional | Business |
 |---|---|---|---|
-| Price per month | **$120** | **$220** | **$550** |
-| Agent replies per month | 1,000 | 3,000 | 10,000 |
-| Channels | Website, Instagram, Messenger | + WhatsApp | All channels |
-| Also adds | — | Lead scoring | Priority support |
-| Setup, one-time | $0 yourself · $149 by us | $249 | $499 |
-| Extra replies | $30 / 1,000 | $30 / 1,000 | $30 / 1,000 |
+| **SaaS** (messaging platform only, no AI agent) | **$60** | **$120** | **$250** |
+| **SaaS + AI Agent** | **$120** | **$220** | **$550** |
+| **SaaS + Post Management** | **$90** | **$170** | **$350** |
+| **SaaS + Post Management + AI Agent** | **$199** | **$299** | **$599** |
+
+| What each tier includes | Starter | Professional | Business |
+|---|---|---|---|
+| Users besides the Admin | 3 | 5 | 10 |
+| Chat channels | 3 of your choice: Facebook (Messenger + comments), Instagram (messages + comments), WhatsApp, website chat | All of them | All of them, with several accounts per network |
+| AI agent replies per month: SaaS + AI Agent | 1,000 | 3,000 | 10,000 |
+| AI agent replies per month: all three together (twice the replies) | 2,000 | 6,000 | 20,000 |
+| TikTok comments | With the AI Agent | With the AI Agent | With the AI Agent |
+| Bookings with Google Calendar | Yes | Yes | Yes |
+| Posts (Post Management packages) | Unlimited, fair use | Unlimited, fair use | Unlimited, fair use |
+| Setup, one-time, by our team: packages with the AI Agent | $149 | $249 | $499 |
+| Setup, one-time, by our team: packages without the AI Agent | $49 | $49 | $99 |
+| Extra AI agent replies | $60 / 1,000 | $60 / 1,000 | $60 / 1,000 |
 | Per-user fees | No | No | No |
 
-- **Enterprise** covers higher volumes, several numbers and websites, or special requirements, by agreement.
-- **What counts as a reply:** every message the AI agent sends to a customer. Messages your colleagues write themselves don't count.
-- **Soft limits:** going over never cuts off a conversation. Extra replies cost $30 per 1,000.
+- **Enterprise** covers higher volumes, unlimited users and accounts, or special requirements, by agreement.
+- **What counts as a reply:** every message the AI agent sends to a customer. Messages your colleagues write themselves don't count. The SaaS and SaaS + Post Management packages have no AI agent: your team answers from the shared inbox.
+- **Soft limits:** going over never cuts off a conversation. Extra agent replies cost $60 per 1,000.
+- **Posts:** the business creates its posts; the platform publishes or schedules them on Facebook, Instagram and YouTube.
 - **Annual prepayment:** the first 2 months are free (base fee only).
 - **Meta's WhatsApp fees** are not included and don't go through AsistentiAI. Since 1 October 2026, Meta charges for WhatsApp Business Platform replies beyond 1,000 per month per number and bills the business directly. Meta charges no per-message fee for Instagram, Messenger or the website chat.
 
@@ -124,13 +136,13 @@ Full details are on the [pricing page](https://asistentiai.com/en/pricing).
 
 ## Shqip
 
-AsistentiAI është platformë shqiptare që i jep çdo biznesi një agjent me inteligjencë artificiale (chatbot AI në shqip) për shërbimin e klientit. Agjenti u përgjigjet klientëve 24/7, brenda sekondave, në faqen e internetit, Instagram, Messenger dhe WhatsApp: në shqip, edhe kur klienti shkruan pa ë e ç, si dhe në anglisht, italisht ose në gjuhën e klientit. Mëson nga faqja, katalogu dhe dokumentet e biznesit, nuk shpik çmime, stok apo politika, dhe kur s'është i sigurt ia kalon bisedën ekipit me një draft përgjigjeje të gatshëm. Planet janë $120 në muaj (Starter), $220 (Professional, me WhatsApp) dhe $550 (Business), në dollarë dhe pa TVSH. Prova falas jep 50 përgjigje të agjentit, pa kartë krediti: llogarinë e provës e hap ekipi ynë brenda ditës, pasi ta kërkoni te [asistentiai.com/regjistrohu](https://asistentiai.com/regjistrohu).
+AsistentiAI është platformë shqiptare që i jep çdo biznesi një agjent me inteligjencë artificiale (chatbot AI në shqip) për shërbimin e klientit. Agjenti u përgjigjet klientëve 24/7, brenda sekondave, në faqen e internetit, Instagram, Messenger dhe WhatsApp: në shqip, edhe kur klienti shkruan pa ë e ç, si dhe në anglisht, italisht ose në gjuhën e klientit. Mëson nga faqja, katalogu dhe dokumentet e biznesit, nuk shpik çmime, stok apo politika, dhe kur s'është i sigurt ia kalon bisedën ekipit me një draft përgjigjeje të gatshëm. Ka katër paketa: platforma e mesazheve (SaaS) nga $60 në muaj, me Agjentin AI nga $120, me Menaxhimin e Postimeve nga $90 dhe të treja bashkë nga $199, në dollarë dhe pa TVSH. Prova falas jep 50 përgjigje të agjentit, pa kartë krediti: llogarinë e provës e hap ekipi ynë brenda ditës, pasi ta kërkoni te [asistentiai.com/regjistrohu](https://asistentiai.com/regjistrohu).
 
 Më shumë: [Chatbot AI në shqip](https://asistentiai.com/chatbot-ne-shqip) · [Çmimet](https://asistentiai.com/cmimet) · [Demo live](https://asistentiai.com/demo) · [Pyetje dhe përgjigje](https://asistentiai.com/pyetje) · [Alternativa e Manychat](https://asistentiai.com/alternativa-manychat)
 
 ## Italiano
 
-AsistentiAI è una piattaforma albanese che dà a ogni azienda un agente di intelligenza artificiale (un chatbot AI in albanese) per il servizio clienti. L'agente risponde ai clienti 24/7, in pochi secondi, su sito, Instagram, Messenger e WhatsApp, in albanese, italiano, inglese o nella lingua del cliente, anche nella stessa conversazione. Impara dal sito, dal catalogo e dai documenti dell'azienda, non inventa prezzi, disponibilità o condizioni e, quando non è sicuro, passa la conversazione al team con una bozza di risposta pronta. I piani costano $120 al mese (Starter), $220 (Professional, con WhatsApp) e $550 (Business), in dollari e IVA esclusa. La prova gratuita offre 50 risposte dell'agente, senza carta di credito: il nostro team apre l'account di prova in giornata, dopo la tua richiesta su [asistentiai.com/it/registrati](https://asistentiai.com/it/registrati).
+AsistentiAI è una piattaforma albanese che dà a ogni azienda un agente di intelligenza artificiale (un chatbot AI in albanese) per il servizio clienti. L'agente risponde ai clienti 24/7, in pochi secondi, su sito, Instagram, Messenger e WhatsApp, in albanese, italiano, inglese o nella lingua del cliente, anche nella stessa conversazione. Impara dal sito, dal catalogo e dai documenti dell'azienda, non inventa prezzi, disponibilità o condizioni e, quando non è sicuro, passa la conversazione al team con una bozza di risposta pronta. Ci sono quattro pacchetti: la piattaforma dei messaggi (SaaS) da $60 al mese, con l'Agente AI da $120, con la Gestione dei Post da $90 e tutti e tre insieme da $199, in dollari e IVA esclusa. La prova gratuita offre 50 risposte dell'agente, senza carta di credito: il nostro team apre l'account di prova in giornata, dopo la tua richiesta su [asistentiai.com/it/registrati](https://asistentiai.com/it/registrati).
 
 Di più: [Chatbot AI in albanese](https://asistentiai.com/it/chatbot-albanese) · [Prezzi](https://asistentiai.com/it/prezzi) · [Demo dal vivo](https://asistentiai.com/it/demo) · [Domande frequenti](https://asistentiai.com/it/domande-frequenti) · [Alternativa a Manychat](https://asistentiai.com/it/alternativa-manychat)
 
