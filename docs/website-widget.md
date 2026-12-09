@@ -1,6 +1,6 @@
 # Adding the AsistentiAI chat to your website
 
-The website chat (widget) is one of AsistentiAI's channels, next to Instagram, Messenger and WhatsApp. Every plan includes it. On your website, the same AI agent answers visitors 24/7, within seconds, in Albanian, English, Italian or the visitor's own language. Its conversations land in the same team inbox as your other channels.
+The website chat (widget) is one of AsistentiAI's channels, next to Instagram, Messenger and WhatsApp. It is available in every package (on Starter as one of the 3 channels you choose). On your website, the same AI agent answers visitors 24/7, within seconds, in Albanian, English, Italian or the visitor's own language. Its conversations land in the same team inbox as your other channels.
 
 ## What you need
 
